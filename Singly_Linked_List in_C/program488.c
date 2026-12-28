@@ -1,0 +1,56 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+#pragma pack(1)
+
+typedef struct node
+{
+  int data;
+  struct node *next;
+} NODE, *PNODE, **PPNODE;
+
+void InsertFirst(PPNODE first, int ino)
+{
+  // logic
+}
+
+void InsertLast(PPNODE first, int ino)
+{
+  // logic
+}
+
+void display(PNODE first)
+{
+  // logic
+}
+
+int count(PNODE first)
+{
+  // logic
+  return 0;
+}
+int main()
+{
+  PNODE head = NULL;
+  int iret = 0;
+
+  InsertFirst(&head, 51);
+  InsertFirst(&head, 21);
+  InsertFirst(&head, 11);
+
+  display(head);
+
+  iret = count(head);
+  printf("number of nodes are:%d\n", iret);
+
+  InsertLast(&head, 101);
+  InsertLast(&head, 111);
+  InsertLast(&head, 121);
+
+  display(head);
+
+  iret = count(head);
+  printf("number of nodes are:%d\n", iret);
+
+  return EXIT_SUCCESS;
+}
